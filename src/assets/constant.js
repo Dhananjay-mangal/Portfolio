@@ -52,7 +52,7 @@ const project = [
       "Designed and developed a personal portfolio website using React and Tailwind CSS, showcasing responsive design and a seamless user experience.Integrated EmailJS to facilitate  communication",
     icons: [react, tailwind, js],
     git: "https://github.com/Dhananjay-mangal/Portfolio",
-    link: "https://dhananjay-mangal-portfolio.vercel.app/",
+    link: "https://portfolio-eight-blush-52.vercel.app/",
   },
   {
     name: "Currency Converter",
