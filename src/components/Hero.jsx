@@ -42,7 +42,7 @@ const Hero = () => {
             />
           </p>
           <p className=" text-md sm:text-lg">
-            C | C++ | Python | Full-Stack Developer | IIIT Kota CSE’28
+            C | C++ | Python | Full-Stack Developer | 2⭐ @codechef | PR & Outreach Lead @CodeBase | IIIT Kota CSE’28
           </p>
           <p className="mb-6 text-md sm:text-lg">
             {/* ...existing code... */}
@@ -55,7 +55,7 @@ const Hero = () => {
               Contact Me
             </a>
             <a
-              href="https://drive.google.com/drive/folders/161t-N7Z9grD4Xjtgpa8wPfSFvVhEv-XG?usp=sharing"
+              href="https://drive.google.com/file/d/1bUzspq8iPg9XPuhJkBIl3R3FfZrJxOQc/view?usp=sharing"
               //link to new tab
               target="_blank"
               className="bg-white text-black hover:bg-gray-300 font-semibold py-2 px-6 rounded-full w-40 border border-grey-500 text-center"

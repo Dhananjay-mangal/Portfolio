@@ -17,7 +17,7 @@ const Time = () => {
           className="vertical-timeline-element--work"
           contentStyle={{ background: "#31304D", color: "#fff" }}
           contentArrowStyle={{ borderRight: "7px solid  rgb(33, 150, 243)" }}
-          date="2022 - Present"
+          date="2024 - Present"
           iconStyle={{ background: "rgb(33, 150, 243)", color: "#fff" }}
           icon={<FaGoogleScholar />}
         >
@@ -42,7 +42,7 @@ const Time = () => {
           contentStyle={{ background: "#31304D", color: "#fff" }}
           contentArrowStyle={{ borderRight: "7px solid  rgb(33, 150, 243)" }}
           className="vertical-timeline-element--work"
-          date="2020-2022"
+          date="2022-2024"
           iconStyle={{ background: "rgb(33, 150, 243)", color: "#fff" }}
           icon={<FaSchool />}
         >
@@ -67,7 +67,7 @@ const Time = () => {
           contentStyle={{ background: "#31304D", color: "#fff" }}
           contentArrowStyle={{ borderRight: "7px solid  rgb(33, 150, 243)" }}
           className="vertical-timeline-element--work"
-          date="2010 - 2020"
+          date="2020 - 2022"
           iconStyle={{ background: "rgb(33, 150, 243)", color: "#fff" }}
           icon={<FaSchool />}
         >
