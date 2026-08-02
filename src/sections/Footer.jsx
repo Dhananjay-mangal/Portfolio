@@ -4,7 +4,7 @@ const Footer = () => {
   return (
     <section>
       <Icons />
-      <p className="text-center">Made by Partik</p>
+      <p className="text-center">Made by Dhananjay</p>
     </section>
   );
 };

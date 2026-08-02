@@ -1,6 +1,7 @@
 import { FaGoogleScholar } from "react-icons/fa6";
 import { FaSchool } from "react-icons/fa";
-import kv from "/edu/kv.png";
+import lh from "/edu/lh.png";
+import d from "/edu/d.png";
 import iiit from "/edu/iiit.png";
 import {
   VerticalTimeline,
@@ -33,7 +34,7 @@ const Time = () => {
               <h4 className="vertical-timeline-element-subtitle">
                 Btech CSE (Graduation)
               </h4>
-              <p>Current CGPA:- 9.25</p>
+              <p>Current CGPA:- 8.72</p>
             </div>
           </div>
         </VerticalTimelineElement>
@@ -48,17 +49,17 @@ const Time = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <img
               className="w-3/4 sm:w-1/2 md:w-1/3 lg:w-1/3 object-contain"
-              src={kv}
-              alt="Kendriya Vidyalaya"
+              src={lh}
+              alt="LokHitkari"
             />
             <div className=" sm:text-left">
               <h3 className="vertical-timeline-element-title">
-                Kendriya Vidyalaya No-2, Ambala Cantt
+                LokHitkari Sr. Sec. School, Karauli
               </h3>
               <h4 className="vertical-timeline-element-subtitle">
                 Senior Secondary Education
               </h4>
-              <p>Percentage:- 97.6%</p>
+              <p>Percentage:- 93%</p>
             </div>
           </div>
         </VerticalTimelineElement>
@@ -73,17 +74,17 @@ const Time = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <img
               className="w-3/4 sm:w-1/2 md:w-1/3 lg:w-1/3 object-contain"
-              src={kv}
-              alt="Kendriya Vidyalaya"
+              src={d}
+              alt="Divine"
             />
             <div className=" sm:text-left">
               <h3 className="vertical-timeline-element-title">
-                Kendriya Vidyalaya No-2, Ambala Cantt
+                Divine Angels Sec. School, Karauli
               </h3>
               <h4 className="vertical-timeline-element-subtitle">
                 Secondary Education
               </h4>
-              <p>Percentage:- 95.4%</p>
+              <p>Percentage:- 95.5%</p>
             </div>
           </div>
         </VerticalTimelineElement>

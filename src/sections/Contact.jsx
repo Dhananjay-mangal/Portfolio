@@ -37,15 +37,15 @@ const Contact = () => {
     setLoading(true);
 
     // Your EmailJS service ID, template ID, and Public Key
-    const serviceId = "service_op5gsr9";
-    const templateId = "template_vza3drg";
-    const publicKey = "spHSiI4Hy9BkTBiWX";
+    const serviceId = "service_pb12lba";
+    const templateId = "template_hgwrkpx";
+    const publicKey = "s2GstTi2qW835E1v7";
 
     // Create a new object that contains dynamic template params
     const templateParams = {
       from_name: name,
       from_email: email,
-      to_name: "Partik Malasi",
+      to_name: "Dhananjay Mangal",
       message: message,
     };
 

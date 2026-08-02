@@ -11,23 +11,18 @@ const Icons = () => {
       <div className="icons">
         <ul>
           <li className="item">
-            <a href="https://github.com/PartikMalasi">
+            <a href="https://github.com/Dhananjay-mangal">
               <i className="fab fa-github icon"></i>
             </a>
           </li>
           <li className="item">
-            <a href="https://www.instagram.com/thisispartik/">
+            <a href="https://www.instagram.com/dhananjay_018_/">
               <i className="fab fa-instagram icon"></i>
             </a>
           </li>
           <li className="item">
-            <a href="https://linkedin.com/in/partik-malasi-736686249/">
+            <a href="https://www.linkedin.com/in/dhananjay-mangal-857a75325/">
               <i className="fab fa-linkedin icon"></i>
-            </a>
-          </li>
-          <li className="item">
-            <a href="https://x.com/MalasiPartik">
-              <i className="fab fa-twitter icon"></i>
             </a>
           </li>
         </ul>

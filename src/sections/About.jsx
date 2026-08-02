@@ -36,7 +36,7 @@ const About = () => {
             <p className="mx-5 text-md sm:text-lg text-slate-300">
               I'm constantly seeking opportunities to expand my knowledge and
               skills in the fields of software engineering, data structures, and
-              algorithms. Additionally, I am a fitness enthusiast and an avid
+              algorithms. Additionally, I am an avid
               learner, constantly striving for self-improvement in both my
               professional and personal pursuits.
             </p>
@@ -69,11 +69,14 @@ const About = () => {
             </div>
             <div className="w-full md:w-1/2 lg:w-1/4 px-2 mb-4">
               <ul className="list-disc pl-4">
-                <li className="text-md sm:text-lg whitespace-nowrap">
+                {/* <li className="text-md sm:text-lg whitespace-nowrap">
                   Computer Networks
-                </li>
+                </li> */}
                 <li className="text-md sm:text-lg whitespace-nowrap">
                   Artificial Intelligence
+                </li>
+                <li className="text-md sm:text-lg whitespace-nowrap">
+                  DBMS
                 </li>
               </ul>
             </div>

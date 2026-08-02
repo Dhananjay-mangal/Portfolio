@@ -21,16 +21,18 @@ const Hero = () => {
             Hey,
           </h1>
           <h1 className="text-4xl md:text-6xl mb-2 sm:mb-5 font-bold leading-normal">
-            I'm <span className="text-red-500">Partik Malasi</span>
+            I'm <span className="text-red-500">Dhananjay Mangal</span>
           </h1>
           <p className="mb-2 text-xl sm:text-3xl">
             <TypeAnimation
               sequence={[
-                "I'm a <MERN Developer/>",
+                "I'm a <Full Stack Developer/>",
                 1000,
                 "I'm a <DSA Enthusiast/>",
                 1000,
                 "I'm a <Competitive Programmer/>",
+                1000,
+                "I'm a <Mern Stack Developer/>",
                 1000,
               ]}
               wrapper="span"
@@ -40,7 +42,7 @@ const Hero = () => {
             />
           </p>
           <p className=" text-md sm:text-lg">
-            SDE Intern @Amazon | Ex - Cisco, Cyble(YC 21), DhagaKart | Gen AI | C++ | Python | Golang | Full-Stack Developer | Microservices | System Design | Distributed Systems | Placement Coordinator | IIIT Kota CSE’26
+            C | C++ | Python | Full-Stack Developer | IIIT Kota CSE’28
           </p>
           <p className="mb-6 text-md sm:text-lg">
             {/* ...existing code... */}
@@ -53,7 +55,7 @@ const Hero = () => {
               Contact Me
             </a>
             <a
-              href="https://drive.google.com/file/d/1vlmGEr3tyCgeru9H9vvZ7kVATq-VwkeT/view?usp=drive_link"
+              href="https://drive.google.com/drive/folders/161t-N7Z9grD4Xjtgpa8wPfSFvVhEv-XG?usp=sharing"
               //link to new tab
               target="_blank"
               className="bg-white text-black hover:bg-gray-300 font-semibold py-2 px-6 rounded-full w-40 border border-grey-500 text-center"
@@ -68,7 +70,7 @@ const Hero = () => {
           data-aos="flip-left" // Apply AOS fade-in animation
           data-aos-delay="400" // Optional delay
           data-aos-duration="1200"
-          src="/Screenshot 2023-11-24 223154.png"
+          src="/mine.png"
           alt="Your Image"
           className="rounded-full sm:h-96 sm:w-96 md:h-96 md:w-96 h-60 w-60"
         />

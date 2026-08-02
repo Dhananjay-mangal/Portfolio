@@ -14,7 +14,6 @@ import MenuItem from "@mui/material/MenuItem";
 const pages = [
   { name: "Home", href: "#" },
   { name: "About", href: "#about" },
-  { name: "Experience", href: "#experience" }, // Added Experience Section
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
   { name: "Education", href: "#education" },
@@ -56,7 +55,7 @@ function Navbar() {
           sx={{ paddingLeft: { xs: 1, md: 0 }, paddingRight: { xs: 1, md: 0 } }}
         >
           <img
-            src="/p.png"
+            src="/l.png"
             alt="Logo"
             className="h-12 w-auto mr-4 rounded-full"
           />
@@ -75,7 +74,7 @@ function Navbar() {
               textDecoration: "none",
             }}
           >
-            Partik Malasi
+            Dhananjay Mangal
           </Typography>
           <Box
             sx={{
