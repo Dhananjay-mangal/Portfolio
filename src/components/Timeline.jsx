@@ -17,7 +17,7 @@ const Time = () => {
           className="vertical-timeline-element--work"
           contentStyle={{ background: "#31304D", color: "#fff" }}
           contentArrowStyle={{ borderRight: "7px solid  rgb(33, 150, 243)" }}
-          date="2024 - Present"
+          date="Aug 2024 - Present"
           iconStyle={{ background: "rgb(33, 150, 243)", color: "#fff" }}
           icon={<FaGoogleScholar />}
         >
@@ -32,9 +32,9 @@ const Time = () => {
                 Indian Institute Of Information Technology Kota
               </h3>
               <h4 className="vertical-timeline-element-subtitle">
-                Btech CSE (Graduation)
+                B.Tech in Computer Science and Engineering
               </h4>
-              <p>Current CGPA:- 8.89</p>
+              <p>GPA: 8.89 / 10</p>
             </div>
           </div>
         </VerticalTimelineElement>

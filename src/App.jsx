@@ -6,7 +6,6 @@ import Projects from "./sections/Projects";
 import Skills from "./sections/Skills";
 import Education from "./sections/Education";
 import Contact from "./sections/Contact";
-import Testimonal from "./sections/About";
 import About from "./sections/About";
 import Loader from "./components/Loader";
 function App() {
@@ -27,7 +26,7 @@ function App() {
   return (
     <>
       <Home />
-      {/* <About /> */}
+      <About />
       <Skills />
       <Projects />
       <Education />

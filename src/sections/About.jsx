@@ -1,7 +1,58 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import hello from "../../hello.json";
 import Lottie from "lottie-react";
 import AOS from "aos";
+import "aos/dist/aos.css";
+import { FaGithub, FaLinkedin, FaExternalLinkAlt } from "react-icons/fa";
+import { SiLeetcode, SiCodeforces, SiCodechef } from "react-icons/si";
+
+const profiles = [
+  {
+    name: "GitHub",
+    handle: "@Dhananjay-mangal",
+    subtitle: "Projects & Open Source",
+    url: "https://github.com/Dhananjay-mangal",
+    icon: FaGithub,
+    accent: "hover:border-white/50 hover:shadow-[0_0_20px_-5px_rgba(255,255,255,0.25)]",
+    iconColor: "text-white",
+  },
+  {
+    name: "LinkedIn",
+    handle: "Dhananjay Mangal",
+    subtitle: "Professional Profile",
+    url: "https://www.linkedin.com/in/dhananjay-mangal-857a75325/",
+    icon: FaLinkedin,
+    accent: "hover:border-sky-400/60 hover:shadow-[0_0_20px_-5px_rgba(56,189,248,0.3)]",
+    iconColor: "text-sky-400",
+  },
+  {
+    name: "LeetCode",
+    handle: "@Dhananjay_coder",
+    subtitle: "DSA & Problem Solving",
+    url: "https://leetcode.com/u/Dhananjay_coder/",
+    icon: SiLeetcode,
+    accent: "hover:border-amber-400/60 hover:shadow-[0_0_20px_-5px_rgba(251,191,36,0.3)]",
+    iconColor: "text-amber-400",
+  },
+  {
+    name: "Codeforces",
+    handle: "@dhananjaymangalkrl",
+    subtitle: "Competitive Programming",
+    url: "https://codeforces.com/profile/dhananjaymangalkrl",
+    icon: SiCodeforces,
+    accent: "hover:border-blue-400/60 hover:shadow-[0_0_20px_-5px_rgba(96,165,250,0.3)]",
+    iconColor: "text-blue-400",
+  },
+  {
+    name: "CodeChef",
+    handle: "@witty_otter_85",
+    subtitle: "2★ Rated • Peak 1510",
+    url: "https://www.codechef.com/users/witty_otter_85",
+    icon: SiCodechef,
+    accent: "hover:border-orange-400/60 hover:shadow-[0_0_20px_-5px_rgba(251,146,60,0.3)]",
+    iconColor: "text-orange-400",
+  },
+];
 
 const About = () => {
   useEffect(() => {
@@ -9,85 +60,86 @@ const About = () => {
   }, []);
 
   return (
-    <section id="about" className="pt-8">
+    <section id="about" className="pt-20 pb-12 px-4 sm:px-8">
       <div
-        data-aos="fade" // Apply AOS fade-in animation
-        data-aos-delay="400" // Optional delay
-        data-aos-duration="1200"
-        className="flex flex-col items-center justify-center min-h-screen  px-4 sm:px-0"
+        data-aos="fade-up"
+        data-aos-delay="200"
+        data-aos-duration="900"
+        className="flex flex-col items-center justify-center max-w-5xl mx-auto"
       >
-        {" "}
-        {/* Added px-4 sm:px-0 */}
-        <h1 className="p-3 text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-500 text-6xl font-bold text-center">
+        <h1 className="p-2 text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-500 text-5xl sm:text-6xl font-bold text-center mb-6">
           About Me
         </h1>
-        <div className="flex flex-col md:flex-row items-center justify-center w-full max-w-6xl mx-auto">
-          <div className="md:w-1/2">
-            <Lottie animationData={hello} />
+
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6 w-full">
+          <div className="w-full md:w-4/12 flex justify-center">
+            <div className="max-w-[220px] w-full">
+              <Lottie animationData={hello} />
+            </div>
           </div>
-          <div className="md:w-2/3 md:pl-8">
-            <p className="text-md sm:text-lg mx-5  text-slate-300">
-              <span className="first-letter text-6xl text-blue-500">I </span>
-              am a passionate and dedicated Computer Science enthusiast
-              currently pursuing my Bachelor of Technology degree in Computer
-              Science at the Indian Institute of Information Technology, Kota.
+
+          <div className="w-full md:w-8/12 space-y-3 text-slate-300 text-base sm:text-lg leading-relaxed">
+            <p>
+              I&apos;m a Computer Science undergraduate at{" "}
+              <span className="text-white font-semibold">IIIT Kota</span>{" "}
+              (B.Tech CSE &apos;28, GPA: 8.89/10) specializing in full-stack
+              development and scalable backend systems with{" "}
+              <span className="text-white font-medium">
+                React.js, Node.js, Express.js, MongoDB, and Docker
+              </span>
+              .
             </p>
-            <br />
-            <p className="mx-5 text-md sm:text-lg text-slate-300">
-              I'm constantly seeking opportunities to expand my knowledge and
-              skills in the fields of software engineering, data structures, and
-              algorithms. Additionally, I am an avid
-              learner, constantly striving for self-improvement in both my
-              professional and personal pursuits.
+            <p>
+              With{" "}
+              <span className="text-white font-medium">
+                500+ DSA problems solved
+              </span>{" "}
+              and a{" "}
+              <span className="text-white font-medium">
+                2★ rating (1510) on CodeChef
+              </span>
+              , I enjoy turning complex engineering and algorithmic challenges
+              into clean, reliable software.
             </p>
           </div>
         </div>
-        <div
-          data-aos="fade-up" // Apply AOS fade-in animation
-          data-aos-delay="400" // Optional delay
-          data-aos-duration="1200"
-          style={{ backgroundColor: "#2caed8" }}
-          className="flex flex-col items-center justify-center w-full max-w-6xl text-black rounded-lg mx-2 md:mx-4 lg:mx-10 mt-8"
-        >
-          <h1 className="text-2xl mb-4 font-bold">Core Fundamentals</h1>
-          <div className="flex flex-wrap justify-center w-3/4">
-            <div className="w-full md:w-1/2 lg:w-1/4 px-2 mb-4">
-              <ul className="list-disc pl-4">
-                <li className="text-md sm:text-lg whitespace-nowrap">DBMS</li>
-                <li className="text-md sm:text-lg whitespace-nowrap">
-                  Software Engineering
-                </li>
-              </ul>
-            </div>
-            <div className="w-full md:w-1/2 lg:w-1/4 px-2 mb-4">
-              <ul className="list-disc pl-4">
-                <li className="text-md sm:text-lg whitespace-nowrap">
-                  Computer Architecture
-                </li>
-                <li className="text-md sm:text-lg whitespace-nowrap">OOPS</li>
-              </ul>
-            </div>
-            <div className="w-full md:w-1/2 lg:w-1/4 px-2 mb-4">
-              <ul className="list-disc pl-4">
-                {/* <li className="text-md sm:text-lg whitespace-nowrap">
-                  Computer Networks
-                </li> */}
-                <li className="text-md sm:text-lg whitespace-nowrap">
-                  Artificial Intelligence
-                </li>
-                <li className="text-md sm:text-lg whitespace-nowrap">
-                  DBMS
-                </li>
-              </ul>
-            </div>
-            <div className="w-full md:w-1/2 lg:w-1/4 px-2 mb-4">
-              <ul className="list-disc pl-4">
-                <li className="text-md sm:text-lg whitespace-nowrap">
-                  Operating System
-                </li>
-                <li className="text-md sm:text-lg whitespace-nowrap">DSA</li>
-              </ul>
-            </div>
+
+        {/* Coding & Developer Profiles */}
+        <div className="w-full mt-8">
+          <h2 className="text-xl sm:text-2xl font-bold text-center text-white mb-5">
+            Developer &amp; Coding Profiles
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {profiles.map((profile) => {
+              const Icon = profile.icon;
+              return (
+                <a
+                  key={profile.name}
+                  href={profile.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`group flex items-center justify-between gap-3.5 rounded-xl border border-white/10 bg-neutral-900/90 px-4 py-3.5 transition-all duration-300 hover:-translate-y-1 ${profile.accent}`}
+                >
+                  <div className="flex items-center gap-3.5 min-w-0">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-white/5 border border-white/10">
+                      <Icon className={`text-2xl ${profile.iconColor}`} />
+                    </div>
+                    <div className="min-w-0">
+                      <h3 className="text-base font-bold text-white truncate">
+                        {profile.name}
+                      </h3>
+                      <p className="text-xs text-purple-300 truncate">
+                        {profile.handle}
+                      </p>
+                      <p className="text-xs text-slate-400 truncate">
+                        {profile.subtitle}
+                      </p>
+                    </div>
+                  </div>
+                  <FaExternalLinkAlt className="text-sm text-slate-500 group-hover:text-white shrink-0 transition-colors" />
+                </a>
+              );
+            })}
           </div>
         </div>
       </div>

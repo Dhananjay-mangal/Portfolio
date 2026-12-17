@@ -1,29 +1,30 @@
 import { TypeAnimation } from "react-type-animation";
 import AOS from "aos";
-import "aos/dist/aos.css"; // Import AOS styles
+import "aos/dist/aos.css";
 import { useEffect } from "react";
+
 const Hero = () => {
   useEffect(() => {
-    AOS.init(); // Initialize AOS
+    AOS.init();
   }, []);
 
   return (
-    <div className="sm:p-40 relative bg-cover bg-center   flex justify-center gap-2 items-center">
-      <div className="flex flex-col-reverse md:flex-row justify-center md:justify-center gap-0 sm:gap-24 items-center w-full px-4 py-20 md:py-16">
+    <div className="relative w-full flex justify-center items-center px-6 sm:px-10 py-6">
+      <div className="flex flex-col-reverse md:flex-row justify-center items-center gap-8 md:gap-16 w-full max-w-6xl mx-auto">
         {/* First column */}
         <div
-          data-aos="fade-up" // Apply AOS fade-in animation
-          data-aos-delay="400" // Optional delay
+          data-aos="fade-up"
+          data-aos-delay="400"
           data-aos-duration="1200"
-          className="w-full md:w-1/2 mt-8 md:mt-0 md:mb-0"
+          className="w-full md:w-1/2 text-center md:text-left"
         >
-          <h1 className="text-4xl mb-2 md:text-6xl sm:mb-5 font-bold leading-normal">
+          <h1 className="text-4xl md:text-6xl mb-2 sm:mb-3 font-bold leading-tight">
             Hey,
           </h1>
-          <h1 className="text-4xl md:text-6xl mb-2 sm:mb-5 font-bold leading-normal">
-            I'm <span className="text-red-500">Dhananjay Mangal</span>
+          <h1 className="text-4xl md:text-6xl mb-3 sm:mb-4 font-bold leading-tight">
+            I&apos;m <span className="text-red-500">Dhananjay Mangal</span>
           </h1>
-          <p className="mb-2 text-xl sm:text-3xl">
+          <p className="mb-3 text-xl sm:text-3xl">
             <TypeAnimation
               sequence={[
                 "I'm a <Full Stack Developer/>",
@@ -32,7 +33,7 @@ const Hero = () => {
                 1000,
                 "I'm a <Competitive Programmer/>",
                 1000,
-                "I'm a <Mern Stack Developer/>",
+                "I'm a <MERN Stack Developer/>",
                 1000,
               ]}
               wrapper="span"
@@ -41,38 +42,35 @@ const Hero = () => {
               repeat={Infinity}
             />
           </p>
-          <p className=" text-md sm:text-lg">
-            C | C++ | Python | Full-Stack Developer | 2⭐ @codechef | Core Member @CodeBase | IIIT Kota CSE’28
+          <p className="text-sm sm:text-base font-medium text-slate-300 mb-6">
+            Full-Stack &amp; Backend Developer | 2⭐ @CodeChef (1510) | 500+ DSA Problems | Core Member @CodeBase | IIIT Kota CSE’28
           </p>
-          <p className="mb-6 text-md sm:text-lg">
-            {/* ...existing code... */}
-          </p>
-          <div className="flex space-x-4">
+          <div className="flex flex-wrap justify-center md:justify-start gap-4">
             <a
-              href="/#contact"
-              className="bg-red-500 hover:bg-red-600 text-white text-center font-semibold py-2 px-6 rounded-full w-40"
+              href="#contact"
+              className="bg-red-500 hover:bg-red-600 text-white text-center font-semibold py-2 px-6 rounded-full w-40 transition-colors"
             >
               Contact Me
             </a>
             <a
-              href="https://drive.google.com/file/d/1bUzspq8iPg9XPuhJkBIl3R3FfZrJxOQc/view?usp=sharing"
-              //link to new tab
+              href="https://drive.google.com/drive/folders/161t-N7Z9grD4Xjtgpa8wPfSFvVhEv-XG?usp=sharing"
               target="_blank"
-              className="bg-white text-black hover:bg-gray-300 font-semibold py-2 px-6 rounded-full w-40 border border-grey-500 text-center"
+              rel="noopener noreferrer"
+              className="bg-white text-black hover:bg-gray-300 font-semibold py-2 px-6 rounded-full w-40 border border-gray-500 text-center transition-colors"
             >
               Resume
             </a>
           </div>
         </div>
-        {/* Second column */}
 
+        {/* Second column */}
         <img
-          data-aos="flip-left" // Apply AOS fade-in animation
-          data-aos-delay="400" // Optional delay
+          data-aos="flip-left"
+          data-aos-delay="400"
           data-aos-duration="1200"
           src="/mine.png"
-          alt="Your Image"
-          className="rounded-full sm:h-96 sm:w-96 md:h-96 md:w-96 h-60 w-60"
+          alt="Dhananjay Mangal"
+          className="rounded-full h-56 w-56 sm:h-80 sm:w-80 md:h-96 md:w-96 object-cover shrink-0"
         />
       </div>
     </div>

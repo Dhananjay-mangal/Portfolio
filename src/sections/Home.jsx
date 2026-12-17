@@ -1,5 +1,4 @@
-import { useEffect, useState } from "react";
-import { gsap } from "gsap";
+import { useEffect } from "react";
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 
@@ -11,7 +10,8 @@ const Home = () => {
   document.body.style.overflow = "auto";
   return (
     <section
-      className=" bg-cover bg-center"
+      id="home"
+      className="min-h-screen flex flex-col justify-center bg-cover bg-center pt-16"
       style={{ backgroundImage: "url(/pexels-skylar-kang-6044198.jpg)" }}
     >
       <Navbar />

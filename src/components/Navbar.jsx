@@ -12,16 +12,36 @@ import Button from "@mui/material/Button";
 import MenuItem from "@mui/material/MenuItem";
 
 const pages = [
-  { name: "Home", href: "#" },
-  { name: "About", href: "#about" },
-  { name: "Skills", href: "#skills" },
-  { name: "Projects", href: "#projects" },
-  { name: "Education", href: "#education" },
+  { name: "Home", href: "#home", id: "home" },
+  { name: "About", href: "#about", id: "about" },
+  { name: "Skills", href: "#skills", id: "skills" },
+  { name: "Projects", href: "#projects", id: "projects" },
+  { name: "Education", href: "#education", id: "education" },
 ];
 
 function Navbar() {
   const [anchorElNav, setAnchorElNav] = React.useState(null);
   const [activePage, setActivePage] = React.useState(pages[0].name);
+
+  React.useEffect(() => {
+    const handleScroll = () => {
+      const scrollMarker = window.scrollY + window.innerHeight * 0.35;
+      let current = pages[0].name;
+
+      for (const page of pages) {
+        const el = document.getElementById(page.id);
+        if (el && scrollMarker >= el.offsetTop) {
+          current = page.name;
+        }
+      }
+
+      setActivePage(current);
+    };
+
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const handleOpenNavMenu = (event) => {
     setAnchorElNav(event.currentTarget);
@@ -41,9 +61,9 @@ function Navbar() {
       className="sm:px-32"
       position="fixed"
       sx={{
-        backgroundColor: "black",
-        opacity: 0.8,
-        zIndex: 1,
+        backgroundColor: "rgba(0, 0, 0, 0.85)",
+        backdropFilter: "blur(8px)",
+        zIndex: 1100,
       }}
     >
       <Container
@@ -63,7 +83,7 @@ function Navbar() {
             variant="h6"
             noWrap
             component="a"
-            href="#"
+            href="#home"
             sx={{
               mr: 2,
               display: { md: "none", lg: "flex" },
@@ -137,6 +157,8 @@ function Navbar() {
               {pages.map((page) => (
                 <MenuItem
                   key={page.name}
+                  component="a"
+                  href={page.href}
                   onClick={() => handlePageChange(page.name)}
                 >
                   <Typography
@@ -152,12 +174,7 @@ function Navbar() {
                         activePage === page.name ? "solid" : "none",
                     }}
                   >
-                    <a
-                      href={page.href}
-                      style={{ textDecoration: "none", color: "inherit" }}
-                    >
-                      {page.name}
-                    </a>
+                    {page.name}
                   </Typography>
                 </MenuItem>
               ))}
