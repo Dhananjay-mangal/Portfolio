@@ -28,7 +28,7 @@ const profiles = [
   {
     name: "LeetCode",
     handle: "@Dhananjay_coder",
-    subtitle: "DSA & Problem Solving",
+    subtitle: "DSA & Interview Prep",
     url: "https://leetcode.com/u/Dhananjay_coder/",
     icon: SiLeetcode,
     accent: "hover:border-amber-400/60 hover:shadow-[0_0_20px_-5px_rgba(251,191,36,0.3)]",
@@ -37,7 +37,7 @@ const profiles = [
   {
     name: "Codeforces",
     handle: "@dhananjaymangalkrl",
-    subtitle: "Competitive Programming",
+    subtitle: "Algorithmic Contests",
     url: "https://codeforces.com/profile/dhananjaymangalkrl",
     icon: SiCodeforces,
     accent: "hover:border-blue-400/60 hover:shadow-[0_0_20px_-5px_rgba(96,165,250,0.3)]",
@@ -46,7 +46,7 @@ const profiles = [
   {
     name: "CodeChef",
     handle: "@witty_otter_85",
-    subtitle: "2★ Rated • Peak 1510",
+    subtitle: "Competitive Programming",
     url: "https://www.codechef.com/users/witty_otter_85",
     icon: SiCodechef,
     accent: "hover:border-orange-400/60 hover:shadow-[0_0_20px_-5px_rgba(251,146,60,0.3)]",
@@ -80,26 +80,19 @@ const About = () => {
 
           <div className="w-full md:w-8/12 space-y-3 text-slate-300 text-base sm:text-lg leading-relaxed">
             <p>
-              I&apos;m a Computer Science undergraduate at{" "}
-              <span className="text-white font-semibold">IIIT Kota</span>{" "}
-              (B.Tech CSE &apos;28, GPA: 8.89/10) specializing in full-stack
-              development and scalable backend systems with{" "}
+              I build end-to-end web applications from database design and
+              JWT-secured REST APIs to containerized services and cloud
+              deployments using{" "}
               <span className="text-white font-medium">
-                React.js, Node.js, Express.js, MongoDB, and Docker
+                React.js, Node.js, Express.js, MongoDB, Docker, PM2, and NGINX
               </span>
               .
             </p>
             <p>
-              With{" "}
-              <span className="text-white font-medium">
-                500+ DSA problems solved
-              </span>{" "}
-              and a{" "}
-              <span className="text-white font-medium">
-                2★ rating (1510) on CodeChef
-              </span>
-              , I enjoy turning complex engineering and algorithmic challenges
-              into clean, reliable software.
+              Currently maintaining an{" "}
+              <span className="text-white font-semibold">8.89 / 10 GPA</span>{" "}
+              in B.Tech CSE, I focus on writing clean, reliable systems and
+              continuously sharpening my algorithmic thinking.
             </p>
           </div>
         </div>

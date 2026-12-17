@@ -42,7 +42,7 @@ const Hero = () => {
               repeat={Infinity}
             />
           </p>
-          <p className="text-sm sm:text-base font-medium text-slate-300 mb-6">
+          <p className="text-sm sm:text-base font-medium text-slate-200 mb-6">
             Full-Stack &amp; Backend Developer | 2⭐ @CodeChef (1510) | 500+ DSA Problems | Core Member @CodeBase | IIIT Kota CSE’28
           </p>
           <div className="flex flex-wrap justify-center md:justify-start gap-4">
@@ -64,14 +64,18 @@ const Hero = () => {
         </div>
 
         {/* Second column */}
-        <img
+        <div
           data-aos="flip-left"
           data-aos-delay="400"
           data-aos-duration="1200"
-          src="/mine.png"
-          alt="Dhananjay Mangal"
-          className="rounded-full h-56 w-56 sm:h-80 sm:w-80 md:h-96 md:w-96 object-cover shrink-0"
-        />
+          className="rounded-full h-56 w-56 sm:h-80 sm:w-80 md:h-96 md:w-96 overflow-hidden shrink-0 border-2 border-white/15 shadow-[0_0_40px_-10px_rgba(239,68,68,0.3)]"
+        >
+          <img
+            src="/mine.jpeg"
+            alt="Dhananjay Mangal"
+            className="w-full h-full object-cover object-[50%_18%] scale-[1.32] translate-x-[8%]"
+          />
+        </div>
       </div>
     </div>
   );
