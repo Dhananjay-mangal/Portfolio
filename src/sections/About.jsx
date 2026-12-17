@@ -80,13 +80,15 @@ const About = () => {
 
           <div className="w-full md:w-8/12 space-y-3 text-slate-300 text-base sm:text-lg leading-relaxed">
             <p>
-              I build end-to-end web applications from database design and
-              JWT-secured REST APIs to containerized services and cloud
-              deployments using{" "}
+              I&apos;m a Computer Science undergraduate at{" "}
+              <span className="text-white font-semibold">IIIT Kota</span>,
+              passionate about building scalable applications and solving
+              real-world problems. I enjoy working with{" "}
               <span className="text-white font-medium">
-                React.js, Node.js, Express.js, MongoDB, Docker, PM2, and NGINX
+                Full Stack Development, Backend Systems, and emerging AI
+                technologies
               </span>
-              .
+              , while constantly learning and building things that matter.
             </p>
             <p>
               Currently maintaining an{" "}

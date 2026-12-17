@@ -71,9 +71,9 @@ const Hero = () => {
           className="rounded-full h-56 w-56 sm:h-80 sm:w-80 md:h-96 md:w-96 overflow-hidden shrink-0 border-2 border-white/15 shadow-[0_0_40px_-10px_rgba(239,68,68,0.3)]"
         >
           <img
-            src="/mine.jpeg"
+            src="/mine-edited.jpg"
             alt="Dhananjay Mangal"
-            className="w-full h-full object-cover object-[50%_18%] scale-[1.32] translate-x-[8%]"
+            className="w-full h-full object-cover"
           />
         </div>
       </div>

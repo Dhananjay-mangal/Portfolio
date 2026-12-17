@@ -9,6 +9,8 @@ const Projects = () => {
     AOS.init();
   }, []);
 
+  const isOddCount = project.length % 2 === 1;
+
   return (
     <div
       id="projects"
@@ -19,14 +21,24 @@ const Projects = () => {
         Projects
       </h1>
       <div
-        className="grid grid-cols-1 lg:grid-cols-2 gap-7 w-full max-w-6xl auto-rows-fr"
+        className="grid grid-cols-1 lg:grid-cols-4 gap-7 w-full max-w-6xl auto-rows-fr"
         data-aos="fade-up"
         data-aos-delay="300"
         data-aos-duration="1000"
       >
-        {project.map((item, idx) => (
-          <ProjectCard data={item} b={idx} key={item.id || item.name} />
-        ))}
+        {project.map((item, idx) => {
+          const isLastOdd = isOddCount && idx === project.length - 1;
+          return (
+            <div
+              key={item.id || item.name}
+              className={`lg:col-span-2 h-full ${
+                isLastOdd ? "lg:col-start-2" : ""
+              }`}
+            >
+              <ProjectCard data={item} b={idx} />
+            </div>
+          );
+        })}
       </div>
     </div>
   );
