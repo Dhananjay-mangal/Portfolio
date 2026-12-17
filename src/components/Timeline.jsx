@@ -34,7 +34,7 @@ const Time = () => {
               <h4 className="vertical-timeline-element-subtitle">
                 Btech CSE (Graduation)
               </h4>
-              <p>Current CGPA:- 8.72</p>
+              <p>Current CGPA:- 8.89</p>
             </div>
           </div>
         </VerticalTimelineElement>

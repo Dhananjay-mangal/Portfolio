@@ -42,7 +42,7 @@ const Hero = () => {
             />
           </p>
           <p className=" text-md sm:text-lg">
-            C | C++ | Python | Full-Stack Developer | 2⭐ @codechef | PR & Outreach Lead @CodeBase | IIIT Kota CSE’28
+            C | C++ | Python | Full-Stack Developer | 2⭐ @codechef | Core Member @CodeBase | IIIT Kota CSE’28
           </p>
           <p className="mb-6 text-md sm:text-lg">
             {/* ...existing code... */}
