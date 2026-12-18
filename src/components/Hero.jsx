@@ -27,11 +27,11 @@ const Hero = () => {
           <p className="mb-3 text-xl sm:text-3xl">
             <TypeAnimation
               sequence={[
+                "I'm an <Aspiring Software Engineer/>",
+                1000,
                 "I'm a <Full Stack Developer/>",
                 1000,
                 "I'm a <DSA Enthusiast/>",
-                1000,
-                "I'm a <Competitive Programmer/>",
                 1000,
                 "I'm a <MERN Stack Developer/>",
                 1000,
@@ -43,7 +43,7 @@ const Hero = () => {
             />
           </p>
           <p className="text-sm sm:text-base font-medium text-slate-200 mb-6">
-            Full-Stack &amp; Backend Developer | 2⭐ @CodeChef (1510) | 500+ DSA Problems | Core Member @CodeBase | IIIT Kota CSE’28
+            Aspiring Software Engineer | Full-Stack &amp; Backend Developer | 500+ DSA Problems | Core Member @CodeBase | IIIT Kota CSE’28
           </p>
           <div className="flex flex-wrap justify-center md:justify-start gap-4">
             <a

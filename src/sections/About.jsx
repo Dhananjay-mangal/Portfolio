@@ -3,56 +3,6 @@ import hello from "../../hello.json";
 import Lottie from "lottie-react";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { FaGithub, FaLinkedin, FaExternalLinkAlt } from "react-icons/fa";
-import { SiLeetcode, SiCodeforces, SiCodechef } from "react-icons/si";
-
-const profiles = [
-  {
-    name: "GitHub",
-    handle: "@Dhananjay-mangal",
-    subtitle: "Projects & Open Source",
-    url: "https://github.com/Dhananjay-mangal",
-    icon: FaGithub,
-    accent: "hover:border-white/50 hover:shadow-[0_0_20px_-5px_rgba(255,255,255,0.25)]",
-    iconColor: "text-white",
-  },
-  {
-    name: "LinkedIn",
-    handle: "Dhananjay Mangal",
-    subtitle: "Professional Profile",
-    url: "https://www.linkedin.com/in/dhananjay-mangal-857a75325/",
-    icon: FaLinkedin,
-    accent: "hover:border-sky-400/60 hover:shadow-[0_0_20px_-5px_rgba(56,189,248,0.3)]",
-    iconColor: "text-sky-400",
-  },
-  {
-    name: "LeetCode",
-    handle: "@Dhananjay_coder",
-    subtitle: "DSA & Interview Prep",
-    url: "https://leetcode.com/u/Dhananjay_coder/",
-    icon: SiLeetcode,
-    accent: "hover:border-amber-400/60 hover:shadow-[0_0_20px_-5px_rgba(251,191,36,0.3)]",
-    iconColor: "text-amber-400",
-  },
-  {
-    name: "Codeforces",
-    handle: "@dhananjaymangalkrl",
-    subtitle: "Algorithmic Contests",
-    url: "https://codeforces.com/profile/dhananjaymangalkrl",
-    icon: SiCodeforces,
-    accent: "hover:border-blue-400/60 hover:shadow-[0_0_20px_-5px_rgba(96,165,250,0.3)]",
-    iconColor: "text-blue-400",
-  },
-  {
-    name: "CodeChef",
-    handle: "@witty_otter_85",
-    subtitle: "Competitive Programming",
-    url: "https://www.codechef.com/users/witty_otter_85",
-    icon: SiCodechef,
-    accent: "hover:border-orange-400/60 hover:shadow-[0_0_20px_-5px_rgba(251,146,60,0.3)]",
-    iconColor: "text-orange-400",
-  },
-];
 
 const About = () => {
   useEffect(() => {
@@ -96,45 +46,6 @@ const About = () => {
               in B.Tech CSE, I focus on writing clean, reliable systems and
               continuously sharpening my algorithmic thinking.
             </p>
-          </div>
-        </div>
-
-        {/* Coding & Developer Profiles */}
-        <div className="w-full mt-8">
-          <h2 className="text-xl sm:text-2xl font-bold text-center text-white mb-5">
-            Developer &amp; Coding Profiles
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {profiles.map((profile) => {
-              const Icon = profile.icon;
-              return (
-                <a
-                  key={profile.name}
-                  href={profile.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`group flex items-center justify-between gap-3.5 rounded-xl border border-white/10 bg-neutral-900/90 px-4 py-3.5 transition-all duration-300 hover:-translate-y-1 ${profile.accent}`}
-                >
-                  <div className="flex items-center gap-3.5 min-w-0">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-white/5 border border-white/10">
-                      <Icon className={`text-2xl ${profile.iconColor}`} />
-                    </div>
-                    <div className="min-w-0">
-                      <h3 className="text-base font-bold text-white truncate">
-                        {profile.name}
-                      </h3>
-                      <p className="text-xs text-purple-300 truncate">
-                        {profile.handle}
-                      </p>
-                      <p className="text-xs text-slate-400 truncate">
-                        {profile.subtitle}
-                      </p>
-                    </div>
-                  </div>
-                  <FaExternalLinkAlt className="text-sm text-slate-500 group-hover:text-white shrink-0 transition-colors" />
-                </a>
-              );
-            })}
           </div>
         </div>
       </div>

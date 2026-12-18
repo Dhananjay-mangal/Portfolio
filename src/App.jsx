@@ -7,6 +7,7 @@ import Skills from "./sections/Skills";
 import Education from "./sections/Education";
 import Contact from "./sections/Contact";
 import About from "./sections/About";
+import CodingProfiles from "./sections/CodingProfiles";
 import Loader from "./components/Loader";
 function App() {
   const [loading, setLoading] = useState(true);
@@ -29,6 +30,7 @@ function App() {
       <About />
       <Skills />
       <Projects />
+      <CodingProfiles />
       <Education />
       <Contact />
       <Footer />

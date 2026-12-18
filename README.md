@@ -10,9 +10,10 @@ A modern, responsive developer portfolio built with **React**, **Vite**, **Tailw
 ## Features
 
 - **Home & Hero Section**: Animated role typing effect (`react-type-animation`), concise bio, direct Contact anchor, and updated Resume link.
-- **About Me Section**: Professional overview covering IIIT Kota B.Tech CSE background, full-stack & Dockerized backend experience, hackathon & club leadership highlights, Core CS fundamentals, and direct cards for developer/coding profiles.
+- **About Me Section**: Concise overview covering IIIT Kota B.Tech CSE background, full-stack & backend focus, and GPA.
 - **Skills Section**: Continuous multi-row CSS marquee displaying programming languages, web technologies, databases, and developer tools.
-- **Projects Section**: Responsive 2-column grid of equal-sized project cards ordered by priority, with tech-stack icons, GitHub links, and live deployment links.
+- **Projects Section**: Responsive equal-sized project cards ordered by priority, with tech-stack icons, GitHub links, and live deployment links.
+- **Developer & Coding Profiles Section**: Direct profile cards placed after Projects for GitHub, LinkedIn, LeetCode, Codeforces, and CodeChef.
 - **Education Timeline**: Interactive vertical timeline (`react-vertical-timeline-component`) detailing academic milestones.
 - **Contact Form**: Integrated with **EmailJS** (`@emailjs/browser`) with client-side validation and Material UI Snackbar notifications.
 - **Smooth Animations**: Scroll-triggered animations with **AOS** and vector animations with **Lottie**.
@@ -49,13 +50,14 @@ Portfolio/
 │   │   ├── ProjectCard.jsx  # Uniform project card component
 │   │   └── Timeline.jsx     # Education timeline component
 │   ├── sections/
-│   │   ├── About.jsx        # Bio, highlights, coding profiles & CS fundamentals
-│   │   ├── Contact.jsx      # EmailJS contact form & toast alerts
-│   │   ├── Education.jsx    # Education section wrapper
-│   │   ├── Footer.jsx       # Footer section
-│   │   ├── Home.jsx         # Home section wrapper
-│   │   ├── Projects.jsx     # Equal-sized project grid section
-│   │   └── Skills.jsx       # Animated skills marquee section
+│   │   ├── About.jsx          # Concise About Me section
+│   │   ├── CodingProfiles.jsx # Developer & coding profile links
+│   │   ├── Contact.jsx        # EmailJS contact form & toast alerts
+│   │   ├── Education.jsx      # Education section wrapper
+│   │   ├── Footer.jsx         # Footer section
+│   │   ├── Home.jsx           # Home section wrapper
+│   │   ├── Projects.jsx       # Equal-sized project grid section
+│   │   └── Skills.jsx         # Animated skills marquee section
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
